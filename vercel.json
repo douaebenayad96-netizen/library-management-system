@@ -1,0 +1,18 @@
+{
+  "version": 2,
+  "builds": [
+    {
+      "src": "library-frontend/package.json",
+      "use": "@vercel/static-build",
+      "config": {
+        "distDir": "library-frontend/build"
+      }
+    }
+  ],
+  "routes": [
+    {
+      "src": "/(.*)",
+      "dest": "/library-frontend/$1"
+    }
+  ]
+}
